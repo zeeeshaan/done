@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "744041724775",
+    "project_id": "done-81400",
+    "storage_bucket": "done-81400.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744041724775:android:ccd6f2c839bd21b7284dc2",
+        "android_client_info": {
+          "package_name": "com.example.done"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2gdAe70jjY7j68C_aUmezD_WUXR1JFdk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
